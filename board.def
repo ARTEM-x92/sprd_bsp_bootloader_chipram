@@ -1,8 +1,8 @@
 ####################################################################
-# list of board.
-# if define new board, please add new item to here,
-# and add xxxx.h(board config header) to include/configs/
-#                       ARCH CPU BOARD          VENDOR    SOC
+# list of board.                                                   #
+# if define new board, please add new item to here,                #
+# and add xxxx.h(board config header) to include/configs/          #
+#                       ARCH CPU BOARD          VENDOR    SOC      #
 ####################################################################
 sp9850ka_1h10_config        : preconfig
 	@$(MKCONFIG) $@ arm armv7 sp9630 spreadtrum sc9630
@@ -16,6 +16,15 @@ sp9850ka_2c20_config        : preconfig
 sp9850ka_2c30_config        : preconfig
 	@$(MKCONFIG) $@ arm armv7 sp9630 spreadtrum sc9630
 
+## SC7731 / SC8830 Begin ##
+# SC7731C Begin #
+sp7731cea_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731cea spreadtrum sc8830
+
+sp7731ceb_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731ceb spreadtrum sc8830
+# SC7731C End #
+# SC7731E Begin #
 sp7731e_1h10_config        : preconfig
 	@$(MKCONFIG) $@ arm armv7 sp7731e_1h10 spreadtrum pike2
 
@@ -24,6 +33,24 @@ sp7731e_1h20_config        : preconfig
 
 sp7731e_16c10_config        : preconfig
 	@$(MKCONFIG) $@ arm armv7 sp7731e_16c10 spreadtrum pike2
+# SC7731E End #
+# SC7731G Begin #
+sp7731gea_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731gea spreadtrum sc8830
+
+sp7731gea_fwvga_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731gea_fwvga spreadtrum sc8830
+
+sp7731gea_hd_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731gea_hd spreadtrum sc8830
+
+sp7731gea_hdr_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731gea_hdr spreadtrum sc8830
+
+sp7731gea_lc_config        : preconfig
+	@$(MKCONFIG) $@ arm armv7 sp7731gea_lc spreadtrum sc8830
+# SC7731G End #
+# SC7731 / SC8830 End
 
 sp9850kh_1h10_config : preconfig
 	@$(MKCONFIG) $@ arm armv8 sp9850kh_1h10 spreadtrum sharklj1
